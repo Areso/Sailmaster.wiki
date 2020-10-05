@@ -1,1 +1,1 @@
-test
+[Gameplay-mechanics (core)](https://github.com/Areso/Sailmaster/wiki/Gameplay-mechanics-%5Bcore%5D)
