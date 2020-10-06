@@ -1,1 +1,3 @@
-1. Mail service
+Tutorial quests:  
+1. Town's NPCs  
+2. Mail service
